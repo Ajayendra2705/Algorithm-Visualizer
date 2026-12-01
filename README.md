@@ -1,43 +1,21 @@
-# 🧠 Algorithm Visualizer
+# Algorithm Visualizer
 
-**Algorithm Visualizer** is an interactive web application designed to visually demonstrate the inner workings of fundamental algorithms. Whether you are a student, educator, or enthusiast, this tool provides a dynamic and intuitive way to explore algorithms through animation and interactivity.
+Animated sorting and searching in the browser, built with React and Vite.
 
----
+Live: https://algorithm-visualizer-psi-three.vercel.app
 
-## ✨ Key Features
+- Sorting: bubble, selection, insertion, merge and quick sort.
+- Searching: linear and binary search.
 
-- 🎞️ **Step-by-step Visualizations**  
-  Watch algorithms unfold one operation at a time, enhancing conceptual clarity.
+Each algorithm in `src/algorithms/` runs on the array of bars, colours the elements it is comparing, plays a tone pitched to the value, and waits between steps. The delay comes from the speed slider.
 
-- 🔢 **Algorithms Covered**
-  - **Sorting Algorithms**: Bubble Sort, Selection Sort, Insertion Sort, Merge Sort, Quick Sort
-  - **Searching Algorithms**: Linear Search, Binary Search
+![Sorting page](src/assets/sortimage.jpg)
 
-- ⚙️ **Customizable Parameters**
-  - Modify animation speed
-  - Shuffle or regenerate input
+![Searching page](src/assets/searchimage.jpg)
 
-- 🖱️ **Interactive Controls**
-  - Play / Pause / Reset
-  - Visual highlight of comparisons, swaps, and decisions
+## Running locally
 
-- 📱 **Responsive Interface**  
-  Optimized for desktops, tablets, and mobile devices.
-
----
-
-## 💡 Technology Stack
-
-| Framework   | Styling | Logic Management |
-|-------------|---------|------------------|
-| React.js    | CSS     | React Hooks      |
-
----
-
-## 📸 Visual Preview
-
-## Sorting Page
-![Algorithm Visualizer Demo](src/assets/sortimage.jpg)
-
-## Searching Page
-![Algorithm Visualizer Demo](src/assets/searchimage.jpg)
+```
+npm install
+npm run dev
+```
